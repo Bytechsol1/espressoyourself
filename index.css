@@ -1,0 +1,49 @@
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --coffee-50: #efebe9;
+    --coffee-100: #d7ccc8;
+    --coffee-200: #bcaaa4;
+    --coffee-300: #a1887f;
+    --coffee-400: #8d6e63;
+    --coffee-500: #795548;
+    --coffee-600: #6d4c41;
+    --coffee-700: #5d4037;
+    --coffee-800: #4e342e;
+    --coffee-900: #3e2723;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.3s ease-out forwards;
+}
+
+/* Custom styles for components */
+.sticky-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+}
